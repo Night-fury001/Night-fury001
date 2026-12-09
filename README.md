@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="profile.jpg" alt="Atharva Shyam Samrat" width="180" style="border-radius: 50%;">
-
 # Hi, I'm Atharva 👋
 
 ### Software Engineering Student | AI Builder
