@@ -57,4 +57,4 @@
 ## 📫 Connect
 
 <!-- Add your links here -->
-LinkedIn: <!-- add link --> · Email: <!-- add email -->
+LinkedIn: https://www.linkedin.com/in/atharva-shyam-samrat-aa7942298?utm_source=share_via&utm_content=profile&utm_medium=member_android · Email: samrat9473@gmail.com
