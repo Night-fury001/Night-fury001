@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1226,55:1D4ED8,100:06B6D4&height=230&section=header&text=Atharva%20Shyam%20Samrat&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20Student%20%C2%B7%20AI%20Builder%20%C2%B7%20Full-Stack%20Developer&descAlignY=57&descSize=16" width="100%" alt="Atharva Shyam Samrat" />
+<img src="./assets/banner.svg" width="100%" alt="Atharva Shyam Samrat — AI & Data Science Student · AI Builder · Full-Stack Developer" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+AI-powered+products;RAG+%C2%B7+Voice+Agents+%C2%B7+Real-Time+Apps;Solving+problems+in+Java+%26+Python;Learning+system+design%2C+one+build+at+a+time" alt="Typing SVG" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Building+AI-powered+products;RAG+%C2%B7+Voice+Agents+%C2%B7+Real-Time+Apps;Solving+problems+in+Java+%26+Python;Learning+system+design%2C+one+build+at+a+time" alt="Building AI-powered products · RAG · Voice Agents · Real-Time Apps" />
 
 <br/>
 
@@ -173,6 +173,6 @@ A channel-based voice app where users join rooms and talk over the internet, bui
 
 *Thanks for stopping by — if you're building something with AI, let's talk.* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:1D4ED8,100:0B1226&height=110&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
