@@ -8,6 +8,7 @@
 
 <a href="https://www.linkedin.com/in/atharva-shyam-samrat-aa7942298"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:samrat9473@gmail.com"><img src="https://img.shields.io/badge/Email-samrat9473%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://atharva-portfolio-night-fury001.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-Live_Website-22C55E?style=for-the-badge" alt="Live portfolio website" /></a>
 <a href="https://github.com/Night-fury001?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 
 <br/><br/>
@@ -96,7 +97,7 @@ A channel-based voice app where users join rooms and talk over the internet, bui
 | Project | What it does | Stack |
 |---|---|---|
 | 🧮 **[LeetCode Solutions](https://github.com/Night-fury001/Leetcode-Solution)** | Accepted DSA solutions, auto-synced from LeetCode with GitHub Actions | Java · GitHub Actions |
-| 🌐 **[PORTFOLIO](https://github.com/Night-fury001/PORTFOLIO)** | This premium full-stack portfolio website — Next.js frontend, Express + MongoDB backend, admin dashboard | Next.js · Tailwind · Express · MongoDB |
+| 🌐 **[PORTFOLIO](https://github.com/Night-fury001/PORTFOLIO)** | This premium full-stack portfolio website — Next.js frontend, Express + MongoDB backend, admin dashboard · **[Live site](https://atharva-portfolio-night-fury001.vercel.app)** | Next.js · Tailwind · Express · MongoDB |
 | 🌱 **git-tutorial** | My first Git repository — where the journey started | HTML · Git |
 
 ---
