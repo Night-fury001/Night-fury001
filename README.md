@@ -96,6 +96,7 @@ A channel-based voice app where users join rooms and talk over the internet, bui
 | Project | What it does | Stack |
 |---|---|---|
 | 🧮 **[LeetCode Solutions](https://github.com/Night-fury001/Leetcode-Solution)** | Accepted DSA solutions, auto-synced from LeetCode with GitHub Actions | Java · GitHub Actions |
+| 🌐 **[PORTFOLIO](https://github.com/Night-fury001/PORTFOLIO)** | This premium full-stack portfolio website — Next.js frontend, Express + MongoDB backend, admin dashboard | Next.js · Tailwind · Express · MongoDB |
 | 🌱 **git-tutorial** | My first Git repository — where the journey started | HTML · Git |
 
 ---
