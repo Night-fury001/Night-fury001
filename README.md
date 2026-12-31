@@ -52,14 +52,15 @@ A local-first RAG application for querying PDFs, notes, ZIP codebases, and GitHu
 </td>
 <td width="50%" valign="top">
 
-### 💼 [TalentmatchAi — Northa](https://github.com/Night-fury001/TalentmatchAi)
+### 💼 [Rozvia](https://github.com/Night-fury001/Rozvia)
 **AI-powered job portal with semantic resume matching**
 
 A production-grade, tri-module platform: job seekers get AI-matched role recommendations, recruiters run an ATS pipeline with interview scheduling, and admins govern users, verify companies, and audit activity — powered by Hugging Face embeddings for semantic matching.
 
 `React 19` · `Node.js` · `Express` · `Prisma` · `Tailwind CSS` · `Hugging Face`
 
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Night-fury001/TalentmatchAi)
+[![Live Demo](https://img.shields.io/badge/%E2%96%B6_Live_Demo-Try_Rozvia-22C55E?style=for-the-badge)](https://rozvia.vercel.app)
+[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Night-fury001/Rozvia)
 
 </td>
 </tr>
